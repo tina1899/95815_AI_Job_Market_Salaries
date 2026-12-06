@@ -1,5 +1,5 @@
-TINA: Follow docs/Tina_PgAdmin_Screenshot_Steps.pdf. Run SQL 03, then each numbered SELECT in SQL 05.
-TINA: Save six screenshots in evidence/m3_screenshots/ and upload the completed update to GitHub.
-TEAMMATE: Open video/Teammate_Salary_Video_Script.md on GitHub.
-TEAMMATE: Record the screenshots and charts while reading the narration, then combine the clip into the team video.
-TEAMMATE: Add the accessible final team video link to the shared report.
+SALARY CLIP: ABOUT 3-4 MINUTES
+
+Open RECORD_SALARY_HERE.md at the repository root. Six screenshots and narration are on that one page.
+For a side-by-side view, download Salary_Recording_One_File.html from the root and open it locally in Chrome or Edge. Record the screenshot area; read the narration panel; click Next.
+No setup, code execution, extra charts or file switching is required for this recording.

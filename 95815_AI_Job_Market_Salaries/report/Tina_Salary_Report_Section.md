@@ -32,7 +32,7 @@ For the main pay comparison, we select salaries within their accompanying range:
 
 Figure 1. Median annual salary in USD, January 2025-March 2026. Range-consistent records with physical country labels, n = 1,155. Counts appear beside each country.
 
-![Salary comparison](charts/01_country_salary_medians.png)
+![Salary comparison](../charts/01_country_salary_medians.png)
 
 The United States has the highest sample median at $184,000 (n = 319), followed closely by the United Arab Emirates at $181,000 (n = 58). Australia is $174,000 (n = 71). India and China both have medians of $140,000, with 57 and 87 records respectively. These are nominal USD comparisons within the compiled sample.
 
@@ -46,7 +46,7 @@ The range conflict is an uncertainty, rather than proof that a source salary is 
 
 Figure 2. Median annual salary in USD for seven U.S. cities, January 2025-March 2026. Range-consistent records, n = 319. Counts appear beside each city.
 
-![Salary comparison](charts/02_us_city_salary_medians.png)
+![Salary comparison](../charts/02_us_city_salary_medians.png)
 
 New York has the highest city median at $207,000 (n = 32), followed by San Francisco at $196,000 (n = 47). Los Angeles has the lowest at $165,500 (n = 42). The gap between New York and Los Angeles is $41,500, or 25.1% of the Los Angeles median. The other medians are Chicago $189,500, Seattle $188,000, Boston $186,000 and Austin $178,500.
 

@@ -1,42 +1,50 @@
 {
-  "status": "awaiting_actual_user_captures",
+  "status": "actual_user_captures_received_and_displayed_results_reviewed",
   "expected_source": "Tina's pgAdmin results from the existing project database",
   "captures": [
     {
-      "filename": "01_raw_salary_sample.png",
+      "filename": "01_raw_salary_sample.png.png",
       "purpose": "Original salary rows",
-      "status": "pending",
-      "expected": "Five rows. The source contains 25 columns; this query shows the main fields."
+      "status": "received_and_displayed_result_matches",
+      "expected": "Five rows. The source contains 25 columns; this query shows the main fields.",
+      "sha256": "562703e8ca11e1dc45367b7fece562621cf1f71e53a3cf931098e2040966329b"
     },
     {
-      "filename": "02_raw_to_serve_counts.png",
+      "filename": "02_raw_to_serve_counts.png.png",
       "purpose": "Pipeline counts",
-      "status": "pending",
-      "expected": "One row: 1500, 1500, 1212, 1155, 319 in that order."
+      "status": "received_and_displayed_result_matches",
+      "expected": "One row: 1500, 1500, 1212, 1155, 319 in that order.",
+      "sha256": "d38c60c05dd93292b2b022e0cdd39ff644936877af5ecbfde86661bee3176070"
     },
     {
-      "filename": "03_salary_conflict_example.png",
+      "filename": "03_salary_conflict_example.png.png",
       "purpose": "A retained salary conflict",
-      "status": "pending",
-      "expected": "One row: AIJOB0003, 360000, 160000, 300000, false, NULL. A blank cell may represent NULL."
+      "status": "received_and_displayed_result_matches",
+      "expected": "One row: AIJOB0003, 360000, 160000, 300000, false, NULL. A blank cell may represent NULL.",
+      "sha256": "f76281bd56a859021e5acdf309fe19e409f9df02140aeca8d5a10dc96269f5fa"
     },
     {
-      "filename": "04_country_salary_summary.png",
+      "filename": "04_country_salary_summary.png.png",
       "purpose": "Country medians",
-      "status": "pending",
-      "expected": "13 rows. First: United States, 319, 184000.00. Next: United Arab Emirates, 58, 181000.00."
+      "status": "received_and_displayed_result_matches",
+      "expected": "13 rows. First: United States, 319, 184000.00. Next: United Arab Emirates, 58, 181000.00.",
+      "sha256": "811b6911ae052d8ad2f96ff2adaa4dd08fc0fe92c88d1d331bc6f8217418c115"
     },
     {
-      "filename": "05_us_city_salary_summary.png",
+      "filename": "05_us_city_salary_summary.png.png",
       "purpose": "U.S. city medians",
-      "status": "pending",
-      "expected": "Seven rows. First: New York, 32, 207000.00. Last: Los Angeles, 42, 165500.00."
+      "status": "received_and_displayed_result_matches",
+      "expected": "Seven rows. First: New York, 32, 207000.00. Last: Los Angeles, 42, 165500.00.",
+      "sha256": "908f8021a948b48e5858b70570a8d5334182133a2f9ca10bcb097b508ca53247"
     },
     {
-      "filename": "06_us_salary_sensitivity.png",
+      "filename": "06_us_salary_sensitivity.png.png",
       "purpose": "Effect of the salary filter",
-      "status": "pending",
-      "expected": "One row: 515, 219000.00, 319, 184000.00, 196."
+      "status": "received_and_displayed_result_matches",
+      "expected": "One row: 515, 219000.00, 319, 184000.00, 196.",
+      "sha256": "9ce3d286956f6b76747c3a7f087320a23581a62939a71dd83b2ee91cc5df6662"
     }
-  ]
+  ],
+  "reviewed_date": "2026-12-06",
+  "scope": "Review of Tina-supplied screenshots; separate from programmatic local PostgreSQL validation."
 }

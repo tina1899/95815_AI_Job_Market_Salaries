@@ -1,81 +1,100 @@
-# Teammate video script: salary contribution
+# Salary video walkthrough - read and scroll
 
-Target: approximately 3 minutes. The teammate speaks and records; Tina supplies the SQL outputs and screenshots. These are system/data images, not the class presentation slides.
+**Length: about 3-4 minutes.** Salary segment only; this is separate from the class presentation.
 
-## Before recording
+## Before recording - one page only
 
-Tina must first run 03 and the six queries in 05, upload the named screenshots to evidence/m3_screenshots/, and commit the files. Until those captures are added, image links below are pending. Do not describe the local validation log as an AWS screenshot.
+1. Stay on this page. Every screenshot and its narration are below, in recording order.
+2. Record the actual database screenshot in each section. Read only the paragraph under **READ ALOUD**; do not read the headings or pointer instructions.
+3. After each paragraph, pause briefly and scroll to the next screenshot. There are six sections. No other files or charts need to be opened, and no code needs to be run for this recording.
+4. For an easier side-by-side view, download `Salary_Recording_One_File.html` from the repository root and open it in Chrome or Edge. It contains all six screenshots and the same narration, works offline and has a Next button. Record the screenshot area while reading the narration panel.
 
-Open this GitHub file and each image at a readable size. Record the actual query/output screenshots and charts while reading the narration. If you have database access, you can run the queries live instead. The class presentation script is separate: presentation/Tina_Presentation_Script.md.
+The images below are Tina's captured PostgreSQL query outputs. The narration covers the source, raw and cleaned layers, quality handling, serving results and limitations. Approximate timestamps are guides, not hard cutoffs. The uploaded image filenames currently end in `.png.png`; these links intentionally match those files.
 
-## 0:00-0:25: Original data
+---
 
-**Show:** `evidence/m3_screenshots/01_raw_salary_sample.png`
+## 1. Original data (0:00-0:35)
 
-![Original data](../evidence/m3_screenshots/01_raw_salary_sample.png)
+**SHOW:** Keep this screenshot visible. Point to the role, salary, range and location columns.
 
-**Say:**
+![1. Original data](../../95815_AI_Job_Market_Salaries/evidence/m3_screenshots/01_raw_salary_sample.png.png)
 
-This section covers our AI salaries data. The source has fifteen hundred records and twenty-five columns, with recorded periods from January 2025 to March 2026. Here are actual source rows showing the role, salary range and location. We keep the original source values available throughout the pipeline.
+**READ ALOUD:**
 
-## 0:25-0:55: Raw-to-serving counts
+> Our salary question is how pay varies across countries and U.S. cities. We used the AI Jobs Market Salaries dataset from Kaggle: fifteen hundred records and twenty-five columns, covering January twenty twenty-five to March twenty twenty-six. These five original PostgreSQL records show the job title, annual salary, salary range and location. The raw source fields are stored as text to preserve the original values.
 
-**Show:** `evidence/m3_screenshots/02_raw_to_serve_counts.png`
+**NEXT:** Pause briefly, then move to the next screenshot.
 
-![Raw-to-serving counts](../evidence/m3_screenshots/02_raw_to_serve_counts.png)
+---
 
-**Say:**
+## 2. Raw, clean and ready to compare (0:35-1:15)
 
-The cleaned table retains all fifteen hundred records. Our main comparison uses salaries within their accompanying minimum and maximum. That gives 1,212 records. Excluding Global geography from that subset leaves 1,155 records across thirteen physical countries. Of these, 319 are U.S. records. These are view filters, so the original records remain intact.
+**SHOW:** Keep this screenshot visible. Follow the five count columns from left to right.
 
-## 0:55-1:20: A quality issue and its handling
+![2. Raw, clean and ready to compare](../../95815_AI_Job_Market_Salaries/evidence/m3_screenshots/02_raw_to_serve_counts.png.png)
 
-**Show:** `evidence/m3_screenshots/03_salary_conflict_example.png`
+**READ ALOUD:**
 
-![A quality issue and its handling](../evidence/m3_screenshots/03_salary_conflict_example.png)
+> These counts check each pipeline stage. Both raw and cleaned tables contain fifteen hundred rows. Cleaning converts data types, standardizes countries and adds quality flags. For the main comparison, we keep salaries that fall within their listed range, leaving twelve hundred and twelve records. We then remove records labelled Global, because they cannot represent a specific country. That leaves eleven hundred and fifty-five records across thirteen countries, including three hundred and nineteen U.S. records. These are filters in analysis views; the original rows are still retained.
 
-**Say:**
+**NEXT:** Pause briefly, then move to the next screenshot.
 
-This example has a salary of 360 thousand dollars beside a range of 160 to 300 thousand. We preserve the original values and mark the range conflict. The separate validated salary field is null. We do not guess a replacement or clip the salary. The main comparison excludes this record, while the sensitivity comparison keeps it.
+---
 
-## 1:20-1:55: Country result and chart
+## 3. A quality issue and our decision (1:15-1:50)
 
-**Show:** `evidence/m3_screenshots/04_country_salary_summary.png`
+**SHOW:** Keep this screenshot visible. Point to 360000, the 160000-300000 range, false, and NULL.
 
-![Country result and chart](../evidence/m3_screenshots/04_country_salary_summary.png)
+![3. A quality issue and our decision](../../95815_AI_Job_Market_Salaries/evidence/m3_screenshots/03_salary_conflict_example.png.png)
 
-**Say:**
+**READ ALOUD:**
 
-This serving summary reports the record count and median salary for each country. The United States median is 184 thousand dollars, based on 319 records. The UAE follows at 181 thousand, based on 58 records. The chart shows the same values, with counts beside each country. These are nominal U.S. dollar comparisons within this compiled sample.
+> Here is a quality issue. The annual salary is three hundred and sixty thousand dollars, but the listed range ends at three hundred thousand. We do not guess a replacement. We keep the original salary, mark the range check as false and leave the separate validated salary field null. The cleaned table keeps this record, while the main comparison excludes it. We also keep an unfiltered comparison to check how this decision affects the results.
 
-Then show the matching country chart:
+**NEXT:** Pause briefly, then move to the next screenshot.
 
-![Country salary medians](../charts/01_country_salary_medians.png)
+---
 
-## 1:55-2:25: U.S. city result and chart
+## 4. Country results (1:50-2:20)
 
-**Show:** `evidence/m3_screenshots/05_us_city_salary_summary.png`
+**SHOW:** Keep this screenshot visible. Point to the United States and UAE rows; n is the record count.
 
-![U.S. city result and chart](../evidence/m3_screenshots/05_us_city_salary_summary.png)
+![4. Country results](../../95815_AI_Job_Market_Salaries/evidence/m3_screenshots/04_country_salary_summary.png.png)
 
-**Say:**
+**READ ALOUD:**
 
-The U.S. city summary covers seven cities. New York has the highest median at 207 thousand dollars, with 32 records. Los Angeles has the lowest at 165 thousand five hundred, with 42 records. The gap is 41 thousand five hundred dollars, about twenty-five percent of the Los Angeles median. The chart uses these same query results.
+> The serving layer groups the eligible records by country. Each row shows the record count and median annual salary in U.S. dollars. The United States has the highest sample median at one hundred and eighty-four thousand dollars, based on three hundred and nineteen records. The UAE follows at one hundred and eighty-one thousand dollars, based on fifty-eight records. 
 
-Then show the matching city chart:
+**NEXT:** Pause briefly, then move to the next screenshot.
 
-![U.S. city salary medians](../charts/02_us_city_salary_medians.png)
+---
 
-## 2:25-3:00: Sensitivity and limits
+## 5. U.S. city results (2:20-2:50)
 
-**Show:** `evidence/m3_screenshots/06_us_salary_sensitivity.png`
+**SHOW:** Keep this screenshot visible. Point to New York at the top and Los Angeles at the bottom.
 
-![Sensitivity and limits](../evidence/m3_screenshots/06_us_salary_sensitivity.png)
+![5. U.S. city results](../../95815_AI_Job_Market_Salaries/evidence/m3_screenshots/05_us_city_salary_summary.png.png)
 
-**Say:**
+**READ ALOUD:**
 
-Including all 515 U.S. records gives a median of 219 thousand dollars. The range check excludes 196 records and gives the main median of 184 thousand. We keep both comparisons visible because the source ranges may be role benchmarks. Individual posting provenance is not independently verified, and we do not adjust for role mix, taxes or living costs. The results are descriptive.
+> The U.S. summary covers seven cities. New York has the highest median at two hundred and seven thousand dollars, based on thirty-two records. Los Angeles has the lowest at one hundred and sixty-five thousand five hundred dollars, based on forty-two records. The difference is forty-one thousand five hundred dollars, or about twenty-five percent of the Los Angeles median. These are sample-level comparisons.
 
-## Wrap up
+**NEXT:** Pause briefly, then move to the next screenshot.
 
-Save the salary clip, combine it with the other dataset sections, and place the accessible final team video link in the final report.
+---
+
+## 6. Check the filter and explain the limits (2:50-3:40)
+
+**SHOW:** Keep this screenshot visible. Compare 515 / 219000 with 319 / 184000; then point to 196 excluded.
+
+![6. Check the filter and explain the limits](../../95815_AI_Job_Market_Salaries/evidence/m3_screenshots/06_us_salary_sensitivity.png.png)
+
+**READ ALOUD:**
+
+> Finally, we checked the salary filter’s effect. Across all five hundred and fifteen U.S. records, the median is two hundred and nineteen thousand dollars. After excluding one hundred and ninety-six records with range conflicts, it becomes one hundred and eighty-four thousand. We show both results because the source ranges may be role benchmarks, rather than strict limits. The data is compiled, and individual posting provenance is not independently verified. We also do not adjust for job level, role mix, taxes or living costs. The findings describe this dataset; they do not prove that moving to a particular location will increase someone’s pay.
+
+**NEXT:** Pause briefly, then move to the next screenshot.
+
+---
+
+**Finish:** Stop the salary clip and send it to the teammate assembling the final team video. No slides or extra chart files are needed for this segment.

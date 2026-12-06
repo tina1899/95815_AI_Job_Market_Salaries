@@ -13,6 +13,10 @@ This project preserves the original salary data, documents quality decisions, an
 
 These are unadjusted descriptive results from a compiled January 2025-March 2026 sample. Individual posting provenance is not independently verified. They do not establish causal salary effects or representative market rankings.
 
+## Record the salary video
+
+Open [RECORD_SALARY_HERE.md](RECORD_SALARY_HERE.md). All six actual database screenshots and the simpler 3-4 minute narration are on one page. For a side-by-side view, download [Salary_Recording_One_File.html](Salary_Recording_One_File.html) and open it locally; it works offline.
+
 ## Final deliverables
 
 - [Full instructions and methodology](95815_AI_Job_Market_Salaries/README.md)
@@ -33,7 +37,7 @@ python -m pip install -r requirements.txt
 python scripts/analyze_salaries.py
 ```
 
-The original source is checksum-pinned. All 1,500 raw and cleaned records remain preserved. New M3 SQL matches the Python outputs in local PostgreSQL 16.2. Earlier AWS ingestion evidence is retained separately; no new M3 AWS execution is claimed. Tina supplies six real pgAdmin screenshots using SQL 05, and the teammate narrates the walkthrough using the supplied script.
+The original source is checksum-pinned. All 1,500 raw and cleaned records remain preserved. New M3 SQL matches the Python outputs in local PostgreSQL 16.2. Earlier AWS ingestion evidence and Tina’s six supplied M3 pgAdmin captures are retained separately from the local PostgreSQL validation log. The teammate narrates the actual query outputs using the single-page recording guide.
 
 ![Country salary medians](95815_AI_Job_Market_Salaries/charts/01_country_salary_medians.png)
 
