@@ -1,0 +1,147 @@
+city,job_title,n
+Austin,AI Agent Developer,3
+Austin,AI Business Analyst,1
+Austin,AI Compliance Manager,2
+Austin,AI Engineer,2
+Austin,AI Ethics Officer,2
+Austin,AI Infrastructure Eng,4
+Austin,AI Product Manager,1
+Austin,AI Research Scientist,4
+Austin,AI Solutions Architect,4
+Austin,Computer Vision Engineer,1
+Austin,Data Engineer (AI),1
+Austin,Data Scientist,5
+Austin,Deep Learning Engineer,4
+Austin,Generative AI Engineer,1
+Austin,LLM Engineer,1
+Austin,ML Engineer,3
+Austin,MLOps Engineer,1
+Austin,Multimodal AI Engineer,4
+Austin,Prompt Engineer,1
+Austin,Robotics Engineer (AI),1
+Austin,Senior Data Scientist,3
+Austin,Senior ML Engineer,5
+Boston,AI Agent Developer,2
+Boston,AI Business Analyst,2
+Boston,AI Compliance Manager,4
+Boston,AI Engineer,3
+Boston,AI Ethics Officer,4
+Boston,AI Product Manager,3
+Boston,AI Security Engineer,2
+Boston,AI Solutions Architect,3
+Boston,Data Engineer (AI),2
+Boston,Deep Learning Engineer,1
+Boston,Generative AI Engineer,3
+Boston,LLM Engineer,2
+Boston,ML Engineer,5
+Boston,MLOps Engineer,1
+Boston,Multimodal AI Engineer,1
+Boston,NLP Engineer,2
+Boston,Prompt Engineer,2
+Boston,RAG Engineer,1
+Boston,Robotics Engineer (AI),2
+Boston,Senior Data Scientist,1
+Boston,Senior ML Engineer,2
+Chicago,AI Agent Developer,2
+Chicago,AI Compliance Manager,1
+Chicago,AI Engineer,6
+Chicago,AI Infrastructure Eng,2
+Chicago,AI Product Manager,4
+Chicago,AI Research Scientist,3
+Chicago,AI Security Engineer,6
+Chicago,AI Solutions Architect,1
+Chicago,Computer Vision Engineer,1
+Chicago,Data Engineer (AI),3
+Chicago,Deep Learning Engineer,3
+Chicago,Generative AI Engineer,1
+Chicago,LLM Engineer,5
+Chicago,ML Engineer,3
+Chicago,MLOps Engineer,3
+Chicago,Multimodal AI Engineer,1
+Chicago,Prompt Engineer,3
+Chicago,RAG Engineer,1
+Chicago,Robotics Engineer (AI),3
+Los Angeles,AI Agent Developer,1
+Los Angeles,AI Business Analyst,3
+Los Angeles,AI Compliance Manager,4
+Los Angeles,AI Engineer,3
+Los Angeles,AI Ethics Officer,2
+Los Angeles,AI Infrastructure Eng,4
+Los Angeles,AI Research Scientist,3
+Los Angeles,AI Security Engineer,2
+Los Angeles,Data Engineer (AI),1
+Los Angeles,Data Scientist,2
+Los Angeles,Generative AI Engineer,2
+Los Angeles,LLM Engineer,3
+Los Angeles,MLOps Engineer,1
+Los Angeles,NLP Engineer,3
+Los Angeles,Prompt Engineer,2
+Los Angeles,RAG Engineer,3
+Los Angeles,Robotics Engineer (AI),2
+Los Angeles,Senior ML Engineer,1
+New York,AI Agent Developer,3
+New York,AI Business Analyst,1
+New York,AI Compliance Manager,1
+New York,AI Engineer,3
+New York,AI Infrastructure Eng,1
+New York,AI Product Manager,1
+New York,AI Research Scientist,1
+New York,AI Security Engineer,2
+New York,AI Solutions Architect,1
+New York,Data Engineer (AI),1
+New York,Data Scientist,1
+New York,Generative AI Engineer,2
+New York,LLM Engineer,1
+New York,ML Engineer,1
+New York,Multimodal AI Engineer,3
+New York,NLP Engineer,1
+New York,Prompt Engineer,1
+New York,RAG Engineer,2
+New York,Robotics Engineer (AI),2
+New York,Senior Data Scientist,2
+New York,Senior ML Engineer,1
+San Francisco,AI Agent Developer,1
+San Francisco,AI Business Analyst,3
+San Francisco,AI Compliance Manager,3
+San Francisco,AI Engineer,2
+San Francisco,AI Ethics Officer,1
+San Francisco,AI Infrastructure Eng,1
+San Francisco,AI Product Manager,3
+San Francisco,AI Research Scientist,3
+San Francisco,AI Security Engineer,1
+San Francisco,AI Solutions Architect,2
+San Francisco,Computer Vision Engineer,2
+San Francisco,Data Engineer (AI),2
+San Francisco,Data Scientist,3
+San Francisco,Deep Learning Engineer,2
+San Francisco,LLM Engineer,3
+San Francisco,ML Engineer,3
+San Francisco,MLOps Engineer,2
+San Francisco,Multimodal AI Engineer,1
+San Francisco,NLP Engineer,2
+San Francisco,Prompt Engineer,2
+San Francisco,Robotics Engineer (AI),1
+San Francisco,Senior Data Scientist,2
+San Francisco,Senior ML Engineer,2
+Seattle,AI Agent Developer,2
+Seattle,AI Business Analyst,1
+Seattle,AI Compliance Manager,1
+Seattle,AI Engineer,1
+Seattle,AI Ethics Officer,2
+Seattle,AI Product Manager,2
+Seattle,AI Research Scientist,3
+Seattle,AI Security Engineer,1
+Seattle,AI Solutions Architect,1
+Seattle,Computer Vision Engineer,3
+Seattle,Data Engineer (AI),3
+Seattle,Deep Learning Engineer,3
+Seattle,Generative AI Engineer,1
+Seattle,LLM Engineer,1
+Seattle,ML Engineer,3
+Seattle,MLOps Engineer,3
+Seattle,Multimodal AI Engineer,4
+Seattle,NLP Engineer,1
+Seattle,Prompt Engineer,2
+Seattle,Robotics Engineer (AI),1
+Seattle,Senior Data Scientist,2
+Seattle,Senior ML Engineer,3

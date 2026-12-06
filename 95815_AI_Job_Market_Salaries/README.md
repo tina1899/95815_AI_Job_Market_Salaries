@@ -1,3 +1,50 @@
+## Final salary analysis (Milestone 3)
+
+The final contribution answers Question 2: how AI pay varies across countries and U.S. cities. It adds serving views, reproducible summaries, two charts, a report section, slides and recording instructions. It is independent of the team's company-matching analysis.
+
+| Result | Value |
+|---|---:|
+| Range-consistent salary records | 1,212 |
+| Physical-country records used in the charts | 1,155 |
+| Countries / U.S. cities | 13 / 7 |
+| U.S. records in the comparison | 319 |
+| U.S. sample median | $184,000 |
+| New York sample median (n=32) | $207,000 |
+| Los Angeles sample median (n=42) | $165,500 |
+| New York-Los Angeles median gap | $41,500 (25.1% of Los Angeles) |
+
+The unfiltered U.S. median is $219,000 across 515 records. The conservative salary-range rule excludes 196 of those records and changes the median to $184,000. Both sets of results remain available in the sensitivity outputs. All 1,500 raw/cleaned records remain intact.
+
+### Final files
+
+- [Country chart](charts/01_country_salary_medians.png) and [U.S. city chart](charts/02_us_city_salary_medians.png), also provided in SVG/PDF.
+- [Country statistics](analysis/country_salary_summary.csv), [city statistics](analysis/us_city_salary_summary.csv), and sensitivity outputs in [analysis/](analysis/).
+- [Final report section, PDF](report/Tina_Salary_Report_Section.pdf) and [editable Word](report/Tina_Salary_Report_Section.docx).
+- [Four salary presentation slides, PDF](presentation/Tina_Salary_Slides.pdf) and [three-minute speaking script](presentation/Tina_Presentation_Script.pdf).
+- [Executed M3 notebook](notebooks/AI_Jobs_Salaries_M3_Executed.ipynb) and [saved HTML walkthrough](notebooks/AI_Jobs_Salaries_M3_Walkthrough.html).
+- [Teammate video script with inline screenshot links](video/Teammate_Salary_Video_Script.md) and [PDF narration](video/Teammate_Salary_Video_Script.pdf).
+- [Tina's detailed pgAdmin instructions](docs/Tina_PgAdmin_Screenshot_Steps.md), [screenshot queries](sql/05_m3_screenshot_queries.sql), and [screenshot checklist](evidence/m3_screenshots/README.md). Tina captures the six PNG images; the teammate narrates and records.
+- [M3 PostgreSQL validation](evidence/m3_postgresql_validation.json) and [actual query outputs](evidence/m3_postgresql_query_outputs.txt).
+
+### Run the final analysis
+
+```bash
+python -m pip install -r requirements.txt
+python scripts/analyze_salaries.py
+```
+
+The script checks the pinned original checksum, reruns cleaning, writes all summaries and regenerates both charts. Python connects to no external database. To inspect or reproduce the M3 notebook, open it in Jupyter with this project folder available.
+
+For the existing PostgreSQL database, run [03_m3_salary_views.sql](sql/03_m3_salary_views.sql), then [04_m3_results_and_video.sql](sql/04_m3_results_and_video.sql). The new views live in `m3_ai_salaries`; the M2 tables stay in `m2_ai_salaries`. For a fresh database, run the M2 load script first. Do not reload it in the already populated schema.
+
+### Interpretation and validation
+
+These are descriptive comparisons of the compiled January 2025-March 2026 sample. Individual posting provenance is not independently verified. Comparisons are unadjusted for role mix, seniority, taxes, exchange-rate timing and living costs. A salary outside its accompanying range is an uncertainty, not proof of an incorrect value. Original data and the sensitivity comparisons preserve that uncertainty.
+
+New SQL was executed in local PostgreSQL 16.2 and matched the Python country/city summaries and sensitivity columns. The M3 SQL rerun succeeded and left the M2 row counts unchanged. This does not claim a new M3 execution on AWS. Historical AWS screenshots below show the earlier M2 ingestion.
+
+## Milestone 2 documentation (retained)
+
 # AI Jobs Market Salaries
 
 Data Engineering 95-815 · Group 2 · Tina Joshi

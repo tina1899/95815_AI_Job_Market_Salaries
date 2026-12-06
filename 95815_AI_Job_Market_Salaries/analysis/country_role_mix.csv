@@ -1,0 +1,305 @@
+country_name,job_title,n
+Australia,AI Agent Developer,3
+Australia,AI Business Analyst,5
+Australia,AI Compliance Manager,5
+Australia,AI Engineer,4
+Australia,AI Ethics Officer,4
+Australia,AI Infrastructure Eng,2
+Australia,AI Product Manager,3
+Australia,AI Research Scientist,1
+Australia,AI Security Engineer,3
+Australia,Computer Vision Engineer,3
+Australia,Data Engineer (AI),3
+Australia,Deep Learning Engineer,4
+Australia,Generative AI Engineer,1
+Australia,LLM Engineer,6
+Australia,ML Engineer,4
+Australia,MLOps Engineer,2
+Australia,Multimodal AI Engineer,4
+Australia,NLP Engineer,2
+Australia,Prompt Engineer,3
+Australia,Robotics Engineer (AI),4
+Australia,Senior Data Scientist,2
+Australia,Senior ML Engineer,3
+Canada,AI Agent Developer,2
+Canada,AI Business Analyst,2
+Canada,AI Compliance Manager,5
+Canada,AI Engineer,7
+Canada,AI Ethics Officer,5
+Canada,AI Infrastructure Eng,4
+Canada,AI Product Manager,2
+Canada,AI Research Scientist,2
+Canada,AI Security Engineer,3
+Canada,AI Solutions Architect,2
+Canada,Computer Vision Engineer,1
+Canada,Data Engineer (AI),2
+Canada,Data Scientist,2
+Canada,Deep Learning Engineer,6
+Canada,Generative AI Engineer,5
+Canada,LLM Engineer,1
+Canada,ML Engineer,2
+Canada,MLOps Engineer,3
+Canada,Multimodal AI Engineer,4
+Canada,NLP Engineer,5
+Canada,Prompt Engineer,4
+Canada,RAG Engineer,3
+Canada,Robotics Engineer (AI),3
+Canada,Senior Data Scientist,2
+Canada,Senior ML Engineer,2
+China,AI Agent Developer,2
+China,AI Business Analyst,3
+China,AI Compliance Manager,3
+China,AI Engineer,5
+China,AI Ethics Officer,5
+China,AI Infrastructure Eng,3
+China,AI Product Manager,5
+China,AI Research Scientist,3
+China,AI Solutions Architect,2
+China,Computer Vision Engineer,2
+China,Data Engineer (AI),1
+China,Data Scientist,4
+China,Deep Learning Engineer,3
+China,Generative AI Engineer,2
+China,LLM Engineer,6
+China,ML Engineer,5
+China,MLOps Engineer,1
+China,Multimodal AI Engineer,5
+China,NLP Engineer,3
+China,Prompt Engineer,4
+China,RAG Engineer,8
+China,Robotics Engineer (AI),6
+China,Senior Data Scientist,4
+China,Senior ML Engineer,2
+France,AI Agent Developer,1
+France,AI Business Analyst,1
+France,AI Engineer,2
+France,AI Ethics Officer,3
+France,AI Infrastructure Eng,2
+France,AI Product Manager,4
+France,AI Research Scientist,2
+France,AI Security Engineer,3
+France,AI Solutions Architect,3
+France,Computer Vision Engineer,2
+France,Data Engineer (AI),1
+France,Data Scientist,2
+France,Deep Learning Engineer,5
+France,Generative AI Engineer,3
+France,LLM Engineer,3
+France,ML Engineer,1
+France,MLOps Engineer,2
+France,Multimodal AI Engineer,4
+France,NLP Engineer,2
+France,Prompt Engineer,2
+France,RAG Engineer,3
+France,Robotics Engineer (AI),2
+France,Senior Data Scientist,2
+France,Senior ML Engineer,2
+Germany,AI Business Analyst,5
+Germany,AI Compliance Manager,2
+Germany,AI Engineer,2
+Germany,AI Infrastructure Eng,2
+Germany,AI Product Manager,5
+Germany,AI Research Scientist,2
+Germany,AI Security Engineer,4
+Germany,AI Solutions Architect,3
+Germany,Computer Vision Engineer,5
+Germany,Data Engineer (AI),4
+Germany,Data Scientist,2
+Germany,Deep Learning Engineer,2
+Germany,Generative AI Engineer,7
+Germany,LLM Engineer,3
+Germany,MLOps Engineer,4
+Germany,NLP Engineer,6
+Germany,Prompt Engineer,2
+Germany,Robotics Engineer (AI),5
+Germany,Senior Data Scientist,3
+Germany,Senior ML Engineer,7
+India,AI Agent Developer,2
+India,AI Business Analyst,2
+India,AI Compliance Manager,2
+India,AI Engineer,5
+India,AI Ethics Officer,1
+India,AI Infrastructure Eng,7
+India,AI Product Manager,3
+India,AI Research Scientist,3
+India,AI Security Engineer,3
+India,AI Solutions Architect,1
+India,Data Engineer (AI),4
+India,Data Scientist,1
+India,Deep Learning Engineer,1
+India,Generative AI Engineer,3
+India,ML Engineer,4
+India,MLOps Engineer,1
+India,Multimodal AI Engineer,3
+India,NLP Engineer,3
+India,Prompt Engineer,1
+India,RAG Engineer,1
+India,Robotics Engineer (AI),2
+India,Senior Data Scientist,2
+India,Senior ML Engineer,2
+Japan,AI Agent Developer,1
+Japan,AI Business Analyst,4
+Japan,AI Compliance Manager,2
+Japan,AI Engineer,5
+Japan,AI Ethics Officer,2
+Japan,AI Infrastructure Eng,3
+Japan,AI Product Manager,3
+Japan,AI Research Scientist,2
+Japan,AI Security Engineer,1
+Japan,AI Solutions Architect,3
+Japan,Computer Vision Engineer,7
+Japan,Data Engineer (AI),3
+Japan,Data Scientist,4
+Japan,Deep Learning Engineer,2
+Japan,Generative AI Engineer,3
+Japan,LLM Engineer,1
+Japan,ML Engineer,2
+Japan,MLOps Engineer,4
+Japan,Multimodal AI Engineer,3
+Japan,NLP Engineer,2
+Japan,Prompt Engineer,3
+Japan,RAG Engineer,1
+Japan,Robotics Engineer (AI),7
+Japan,Senior Data Scientist,1
+Japan,Senior ML Engineer,2
+Netherlands,AI Agent Developer,6
+Netherlands,AI Business Analyst,3
+Netherlands,AI Compliance Manager,3
+Netherlands,AI Engineer,2
+Netherlands,AI Ethics Officer,3
+Netherlands,AI Product Manager,4
+Netherlands,AI Research Scientist,2
+Netherlands,AI Security Engineer,2
+Netherlands,AI Solutions Architect,4
+Netherlands,Computer Vision Engineer,1
+Netherlands,Data Engineer (AI),1
+Netherlands,Data Scientist,3
+Netherlands,Deep Learning Engineer,3
+Netherlands,Generative AI Engineer,6
+Netherlands,LLM Engineer,3
+Netherlands,MLOps Engineer,1
+Netherlands,Multimodal AI Engineer,5
+Netherlands,NLP Engineer,3
+Netherlands,Prompt Engineer,1
+Netherlands,RAG Engineer,2
+Netherlands,Robotics Engineer (AI),5
+Netherlands,Senior Data Scientist,5
+Netherlands,Senior ML Engineer,3
+Singapore,AI Agent Developer,3
+Singapore,AI Business Analyst,4
+Singapore,AI Engineer,2
+Singapore,AI Ethics Officer,4
+Singapore,AI Infrastructure Eng,3
+Singapore,AI Product Manager,5
+Singapore,AI Solutions Architect,1
+Singapore,Computer Vision Engineer,2
+Singapore,Data Engineer (AI),4
+Singapore,Data Scientist,1
+Singapore,Deep Learning Engineer,2
+Singapore,Generative AI Engineer,8
+Singapore,LLM Engineer,3
+Singapore,ML Engineer,2
+Singapore,MLOps Engineer,1
+Singapore,Multimodal AI Engineer,2
+Singapore,NLP Engineer,2
+Singapore,Prompt Engineer,6
+Singapore,RAG Engineer,1
+Singapore,Robotics Engineer (AI),3
+Singapore,Senior Data Scientist,2
+Singapore,Senior ML Engineer,4
+Switzerland,AI Agent Developer,1
+Switzerland,AI Business Analyst,1
+Switzerland,AI Compliance Manager,4
+Switzerland,AI Engineer,1
+Switzerland,AI Ethics Officer,6
+Switzerland,AI Infrastructure Eng,1
+Switzerland,AI Product Manager,3
+Switzerland,AI Research Scientist,3
+Switzerland,AI Security Engineer,5
+Switzerland,AI Solutions Architect,3
+Switzerland,Computer Vision Engineer,3
+Switzerland,Data Engineer (AI),1
+Switzerland,Data Scientist,2
+Switzerland,Deep Learning Engineer,4
+Switzerland,Generative AI Engineer,2
+Switzerland,LLM Engineer,3
+Switzerland,ML Engineer,2
+Switzerland,MLOps Engineer,2
+Switzerland,Multimodal AI Engineer,3
+Switzerland,Prompt Engineer,3
+Switzerland,RAG Engineer,3
+Switzerland,Robotics Engineer (AI),4
+Switzerland,Senior Data Scientist,6
+Switzerland,Senior ML Engineer,1
+United Arab Emirates,AI Agent Developer,4
+United Arab Emirates,AI Business Analyst,3
+United Arab Emirates,AI Compliance Manager,2
+United Arab Emirates,AI Engineer,1
+United Arab Emirates,AI Ethics Officer,2
+United Arab Emirates,AI Product Manager,1
+United Arab Emirates,AI Research Scientist,4
+United Arab Emirates,AI Solutions Architect,3
+United Arab Emirates,Computer Vision Engineer,1
+United Arab Emirates,Data Engineer (AI),1
+United Arab Emirates,Data Scientist,3
+United Arab Emirates,Deep Learning Engineer,2
+United Arab Emirates,Generative AI Engineer,2
+United Arab Emirates,LLM Engineer,3
+United Arab Emirates,ML Engineer,3
+United Arab Emirates,MLOps Engineer,4
+United Arab Emirates,Multimodal AI Engineer,3
+United Arab Emirates,NLP Engineer,4
+United Arab Emirates,Prompt Engineer,2
+United Arab Emirates,RAG Engineer,3
+United Arab Emirates,Robotics Engineer (AI),4
+United Arab Emirates,Senior Data Scientist,1
+United Arab Emirates,Senior ML Engineer,2
+United Kingdom,AI Agent Developer,3
+United Kingdom,AI Business Analyst,4
+United Kingdom,AI Compliance Manager,6
+United Kingdom,AI Engineer,3
+United Kingdom,AI Ethics Officer,2
+United Kingdom,AI Infrastructure Eng,3
+United Kingdom,AI Product Manager,4
+United Kingdom,AI Research Scientist,2
+United Kingdom,AI Security Engineer,3
+United Kingdom,Computer Vision Engineer,1
+United Kingdom,Data Engineer (AI),1
+United Kingdom,Data Scientist,5
+United Kingdom,Deep Learning Engineer,2
+United Kingdom,Generative AI Engineer,3
+United Kingdom,LLM Engineer,5
+United Kingdom,ML Engineer,2
+United Kingdom,MLOps Engineer,1
+United Kingdom,Multimodal AI Engineer,2
+United Kingdom,NLP Engineer,2
+United Kingdom,Prompt Engineer,7
+United Kingdom,RAG Engineer,4
+United Kingdom,Robotics Engineer (AI),3
+United Kingdom,Senior Data Scientist,6
+United Kingdom,Senior ML Engineer,4
+United States,AI Agent Developer,14
+United States,AI Business Analyst,11
+United States,AI Compliance Manager,16
+United States,AI Engineer,20
+United States,AI Ethics Officer,11
+United States,AI Infrastructure Eng,12
+United States,AI Product Manager,14
+United States,AI Research Scientist,17
+United States,AI Security Engineer,14
+United States,AI Solutions Architect,12
+United States,Computer Vision Engineer,7
+United States,Data Engineer (AI),13
+United States,Data Scientist,11
+United States,Deep Learning Engineer,13
+United States,Generative AI Engineer,10
+United States,LLM Engineer,16
+United States,ML Engineer,18
+United States,MLOps Engineer,11
+United States,Multimodal AI Engineer,14
+United States,NLP Engineer,9
+United States,Prompt Engineer,13
+United States,RAG Engineer,7
+United States,Robotics Engineer (AI),12
+United States,Senior Data Scientist,10
+United States,Senior ML Engineer,14

@@ -1,0 +1,41 @@
+{
+  "execution_scope": "Actual local PostgreSQL. No new AWS/RDS connection or load was performed.",
+  "postgresql_version": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+  "execution_mode": "PostgreSQL standalone backend, no network sockets",
+  "verified_at_utc": "2026-12-06T20:47:40.760225+00:00",
+  "source_sha256": "6ae7bc7bf724250cd8c977f86b620128318070a23cb0b17340e58d2321f7864e",
+  "stage_counts": {
+    "raw_rows": 1500,
+    "cleaned_rows": 1500,
+    "salary_consistent_rows": 1212,
+    "country_salary_rows": 1155,
+    "us_salary_rows": 319
+  },
+  "comparisons": [
+    {
+      "view": "country_summary",
+      "rows": 13,
+      "all_columns_match_python": true
+    },
+    {
+      "view": "us_city_summary",
+      "rows": 7,
+      "all_columns_match_python": true
+    },
+    {
+      "view": "country_sensitivity",
+      "rows": 13,
+      "all_columns_match_python": true
+    },
+    {
+      "view": "us_city_sensitivity",
+      "rows": 7,
+      "all_columns_match_python": true
+    }
+  ],
+  "m3_rerun_succeeded": true,
+  "read_only_demo_sql_executed": true,
+  "m2_source_row_counts_preserved": true,
+  "screenshot_query_script_executed_locally": true,
+  "aws_pgadmin_screenshot_status": "Actual user captures required; not supplied yet."
+}

@@ -1,0 +1,54 @@
+EXECUTION SCOPE: actual local PostgreSQL, not a connection to Tina's AWS RDS database.
+PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit
+
+country_summary
+country_iso2         country_name   n  median_salary_usd  mean_salary_usd  p25_salary_usd  p75_salary_usd
+          AE United Arab Emirates  58           181000.0        184758.62        139750.0        232750.0
+          AU            Australia  71           174000.0        177281.69        137500.0        208500.0
+          CA               Canada  79           156000.0        169468.35        139000.0        208000.0
+          CH          Switzerland  67           160000.0        175029.85        140000.0        214500.0
+          CN                China  87           140000.0        134287.36        115000.0        150000.0
+          DE              Germany  75           162000.0        174066.67        140500.0        202000.0
+          FR               France  57           155000.0        165526.32        140000.0        186000.0
+          GB       United Kingdom  78           163500.0        162987.18        138500.0        187750.0
+          IN                India  57           140000.0        133122.81        120000.0        145000.0
+          JP                Japan  71           150000.0        161845.07        130500.0        183500.0
+          NL          Netherlands  71           160000.0        170154.93        141000.0        184500.0
+          SG            Singapore  65           167000.0        172661.54        141000.0        206000.0
+          US        United States 319           184000.0        188517.24        155000.0        221500.0
+
+us_city_summary
+         city  n  median_salary_usd  mean_salary_usd  p25_salary_usd  p75_salary_usd
+       Austin 54           178500.0        183796.30        151750.0        203750.0
+       Boston 48           186000.0        189791.67        158500.0        224000.0
+      Chicago 52           189500.0        184711.54        155750.0        213750.0
+  Los Angeles 42           165500.0        174428.57        141000.0        218750.0
+     New York 32           207000.0        202562.50        164750.0        236000.0
+San Francisco 47           196000.0        195276.60        171500.0        223500.0
+      Seattle 44           188000.0        193431.82        158750.0        221250.0
+
+country_sensitivity
+country_iso2         country_name  n_all  median_salary_usd_all  n_range_consistent  median_salary_usd_range_consistent  excluded_n  excluded_pct
+          AE United Arab Emirates     62               186500.0                  58                            181000.0           4          6.45
+          AU            Australia     78               180500.0                  71                            174000.0           7          8.97
+          CA               Canada     85               159000.0                  79                            156000.0           6          7.06
+          CH          Switzerland     76               167500.0                  67                            160000.0           9         11.84
+          CN                China     87               140000.0                  87                            140000.0           0          0.00
+          DE              Germany     81               173000.0                  75                            162000.0           6          7.41
+          FR               France     66               160000.0                  57                            155000.0           9         13.64
+          GB       United Kingdom     90               167500.0                  78                            163500.0          12         13.33
+          IN                India     57               140000.0                  57                            140000.0           0          0.00
+          JP                Japan     76               158500.0                  71                            150000.0           5          6.58
+          NL          Netherlands     74               160000.0                  71                            160000.0           3          4.05
+          SG            Singapore     71               180000.0                  65                            167000.0           6          8.45
+          US        United States    515               219000.0                 319                            184000.0         196         38.06
+
+us_city_sensitivity
+         city  n_all  median_salary_usd_all  n_range_consistent  median_salary_usd_range_consistent  excluded_n  excluded_pct
+       Austin     77               197000.0                  54                            178500.0          23         29.87
+       Boston     70               206500.0                  48                            186000.0          22         31.43
+      Chicago     77               213000.0                  52                            189500.0          25         32.47
+  Los Angeles     63               210000.0                  42                            165500.0          21         33.33
+     New York     67               242000.0                  32                            207000.0          35         52.24
+San Francisco     92               233500.0                  47                            196000.0          45         48.91
+      Seattle     69               221000.0                  44                            188000.0          25         36.23

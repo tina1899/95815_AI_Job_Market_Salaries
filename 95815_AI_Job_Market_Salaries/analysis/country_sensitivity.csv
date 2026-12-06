@@ -1,0 +1,14 @@
+country_iso2,country_name,n_all,median_salary_usd_all,n_range_consistent,median_salary_usd_range_consistent,excluded_n,excluded_pct
+US,United States,515,219000.0,319,184000.0,196,38.06
+AE,United Arab Emirates,62,186500.0,58,181000.0,4,6.45
+AU,Australia,78,180500.0,71,174000.0,7,8.97
+SG,Singapore,71,180000.0,65,167000.0,6,8.45
+DE,Germany,81,173000.0,75,162000.0,6,7.41
+CH,Switzerland,76,167500.0,67,160000.0,9,11.84
+GB,United Kingdom,90,167500.0,78,163500.0,12,13.33
+FR,France,66,160000.0,57,155000.0,9,13.64
+NL,Netherlands,74,160000.0,71,160000.0,3,4.05
+CA,Canada,85,159000.0,79,156000.0,6,7.06
+JP,Japan,76,158500.0,71,150000.0,5,6.58
+CN,China,87,140000.0,87,140000.0,0,0.0
+IN,India,57,140000.0,57,140000.0,0,0.0

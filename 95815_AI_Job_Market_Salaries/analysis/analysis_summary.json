@@ -1,0 +1,43 @@
+{
+  "raw_rows": 1500,
+  "cleaned_rows": 1500,
+  "salary_range_conflicts": 288,
+  "salary_consistent_rows": 1212,
+  "physical_country_salary_rows": 1155,
+  "global_excluded_after_salary_filter": 57,
+  "us_salary_rows": 319,
+  "country_count": 13,
+  "us_city_count": 7,
+  "source_period": "January 2025-March 2026",
+  "currency": "USD per year",
+  "country_top": {
+    "country_iso2": "US",
+    "country_name": "United States",
+    "n": 319,
+    "median_salary_usd": 184000.0,
+    "mean_salary_usd": 188517.24,
+    "p25_salary_usd": 155000.0,
+    "p75_salary_usd": 221500.0
+  },
+  "city_top": {
+    "city": "New York",
+    "n": 32,
+    "median_salary_usd": 207000.0,
+    "mean_salary_usd": 202562.5,
+    "p25_salary_usd": 164750.0,
+    "p75_salary_usd": 236000.0
+  },
+  "city_bottom": {
+    "city": "Los Angeles",
+    "n": 42,
+    "median_salary_usd": 165500.0,
+    "mean_salary_usd": 174428.57,
+    "p25_salary_usd": 141000.0,
+    "p75_salary_usd": 218750.0
+  },
+  "city_median_gap_usd": 41500.0,
+  "city_median_gap_pct_of_bottom": 25.08,
+  "source_sha256": "6ae7bc7bf724250cd8c977f86b620128318070a23cb0b17340e58d2321f7864e",
+  "interpretation": "Descriptive, unadjusted comparisons of a compiled sample. No causal or representative market claim.",
+  "database_execution": "See evidence/m3_postgresql_validation.json. Python itself does not connect to AWS."
+}

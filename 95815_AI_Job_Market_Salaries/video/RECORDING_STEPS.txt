@@ -1,0 +1,5 @@
+TINA: Follow docs/Tina_PgAdmin_Screenshot_Steps.pdf. Run SQL 03, then each numbered SELECT in SQL 05.
+TINA: Save six screenshots in evidence/m3_screenshots/ and upload the completed update to GitHub.
+TEAMMATE: Open video/Teammate_Salary_Video_Script.md on GitHub.
+TEAMMATE: Record the screenshots and charts while reading the narration, then combine the clip into the team video.
+TEAMMATE: Add the accessible final team video link to the shared report.

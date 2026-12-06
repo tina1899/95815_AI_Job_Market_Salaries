@@ -1,0 +1,42 @@
+{
+  "status": "awaiting_actual_user_captures",
+  "expected_source": "Tina's pgAdmin results from the existing project database",
+  "captures": [
+    {
+      "filename": "01_raw_salary_sample.png",
+      "purpose": "Original salary rows",
+      "status": "pending",
+      "expected": "Five rows. The source contains 25 columns; this query shows the main fields."
+    },
+    {
+      "filename": "02_raw_to_serve_counts.png",
+      "purpose": "Pipeline counts",
+      "status": "pending",
+      "expected": "One row: 1500, 1500, 1212, 1155, 319 in that order."
+    },
+    {
+      "filename": "03_salary_conflict_example.png",
+      "purpose": "A retained salary conflict",
+      "status": "pending",
+      "expected": "One row: AIJOB0003, 360000, 160000, 300000, false, NULL. A blank cell may represent NULL."
+    },
+    {
+      "filename": "04_country_salary_summary.png",
+      "purpose": "Country medians",
+      "status": "pending",
+      "expected": "13 rows. First: United States, 319, 184000.00. Next: United Arab Emirates, 58, 181000.00."
+    },
+    {
+      "filename": "05_us_city_salary_summary.png",
+      "purpose": "U.S. city medians",
+      "status": "pending",
+      "expected": "Seven rows. First: New York, 32, 207000.00. Last: Los Angeles, 42, 165500.00."
+    },
+    {
+      "filename": "06_us_salary_sensitivity.png",
+      "purpose": "Effect of the salary filter",
+      "status": "pending",
+      "expected": "One row: 515, 219000.00, 319, 184000.00, 196."
+    }
+  ]
+}
